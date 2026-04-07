@@ -1,0 +1,169 @@
+/* Estilos Generales */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    color: #333;
+}
+
+/* Cabecera */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+}
+
+.logo .nombre {
+    color: #2ecc71;
+    font-size: 24px;
+    font-weight: bold;
+    display: block;
+}
+
+.logo .eslogan {
+    color: #3498db;
+    font-size: 20px;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.btn-hoy {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+/* Sección Hero */
+.hero {
+    padding: 100px 50px;
+    height: 400px; /* Ajusta la altura según necesites */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-image: 
+        linear-gradient(rgba(46, 125, 50, 0.7), rgba(46, 125, 50, 0.7)), 
+        url('personas.jpg');
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+
+}
+
+.hero h1 {
+    color: #2ecc71;
+    font-size: 40px;
+}
+
+.btn-verde {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    margin-right: 10px;
+    border-radius: 5px;
+}
+
+.btn-blanco {
+    background-color: white;
+    color: #27ae60;
+    border: 2px solid #27ae60;
+    padding: 15px 25px;
+    border-radius: 5px;
+}
+
+/* Controla el tamaño de tus 4 archivos .png */
+.icono-caja img {
+    max-width: 90px; /* Ajusta este número si quieres que se vean más grandes o pequeños */
+    height: auto;    /* Mantiene la proporción original */
+}
+
+/* Estilo de la tarjeta para que queden 4 en línea */
+.contenedor-tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    width: 230px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Sección de Contacto */
+.contacto {
+    padding: 60px 20px;
+    background-color: #f9f9f9; /* Un gris muy suave para diferenciarlo */
+    text-align: center;
+}
+
+.contacto-titulo h2 {
+    color: #27ae60;
+    margin-bottom: 10px;
+}
+
+.contacto-titulo p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Estilo del Formulario */
+.formulario {
+    max-width: 500px; /* Ancho máximo para que no se vea gigante */
+    margin: 0 auto;   /* Centra el formulario en la pantalla */
+    text-align: left; /* Alinea los textos de las etiquetas a la izquierda */
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.grupo-entrada {
+    margin-bottom: 20px;
+}
+
+.grupo-entrada label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.grupo-entrada input, 
+.grupo-entrada textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: inherit;
+    box-sizing: border-box; /* Importante: para que el padding no ensanche el cuadro */
+}
+
+/* Botón de Enviar */
+.btn-enviar {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: #219150;
+}
